@@ -1,0 +1,18 @@
+# Environment variables
+.env
+#wallpaper
+img/*
+# Build artifacts
+wallpaper
+*.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+
+.omc/*
